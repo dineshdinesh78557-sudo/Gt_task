@@ -1,0 +1,55 @@
+.dinesh{
+    background-color: aquamarine;
+    width: 335px;
+    border-radius: 20px;
+    border: 1px solid black;
+    
+    
+}
+.card{
+    margin-left: 20px;
+}
+.outbox{
+    background-color: chartreuse;
+    height: 500px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+   
+}
+
+
+
+
+
+.photo{
+    width: 100px;
+    height: 100px;
+    margin-left: 120px;
+    border-radius: 10px;
+    border: 1px solid black;
+
+}
+    
+
+
+
+
+.one{
+    margin-left:120px;
+}
+.box{
+    margin-left: 120px;
+    border-radius: 8px;
+    border: 2px solid black;
+    width: 100px;
+    height: 50px;
+    color:black;
+    background-color: blanchedalmond;
+    margin-bottom: 10px;
+   
+}
+.para{
+    margin-left: 10px;
+}

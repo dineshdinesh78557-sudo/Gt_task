@@ -1,0 +1,41 @@
+.box{
+    background-color: aqua;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    height: 430px;
+    justify-content: space-between;
+    
+    
+    
+}
+  .dinesh{
+    width:160px;
+    height: 270px;
+    margin-left: 30px;
+    margin-top: 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    
+    
+  } 
+  
+  .child1{
+    border: 2px solid black;
+    border-radius: 10px;
+    width:400px ;
+    text-align: center;
+
+  }
+  .h3{
+    width: 350px;
+    font-weight: bold;
+     text-align: center;
+     margin-left: 10px;
+  }
+  .book{
+    background-color: blue;
+    color: black;
+    margin-top: 10px;
+    width: 90px;
+  }
+  
